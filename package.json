@@ -1,0 +1,30 @@
+{
+  "name": "free-jmi-cjmrc-portal",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5174",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview --port 4174"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.109.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "lucide-react": "^1.85.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "oxlint": "^1.94.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}
